@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-080813-15DC-nersissian-2026-rule84-mod-three-center-column",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A(t,x)$ be the orbit of the canonical polynomial lift of Wolfram’s Rule 84 modulo $3$ from a single seed at the origin. Is its center column $A(t,0)$ equal to $1$ at time zero, followed by the repeating block $(1,2,2)$? Specifically, does $A(0,0)=1$ hold, with the following equalities for every $s\\in\\mathbb{N}$?\n$$\nA(3s+1,0)=1,\\qquad A(3s+2,0)=2,\\qquad A(3s+3,0)=2\n$$",
+          "title": "Does the center column of Rule 84 modulo three repeat (1, 2, 2) from time one?",
+          "value": "The formula gives the center cell at every time. Since the center values are units modulo 3 and the local rule preserves the zero left half-line, Corollaries 1 and 2 give diagonal-basis universality for every finite window modulo every positive power of 3."
+        },
+        "zh": {
+          "statement": "设 $A(t,x)$ 为 Wolfram 84 号规则的规范多项式提升在模 $3$ 下从原点单种子出发的轨道。中心列 $A(t,0)$ 是否在时刻 $0$ 取值 $1$，随后循环取值 $(1,2,2)$？即 $A(0,0)=1$ 是否成立，并且对每个 $s\\in\\mathbb{N}$，下列等式是否同时成立？\n$$\nA(3s+1,0)=1,\\qquad A(3s+2,0)=2,\\qquad A(3s+3,0)=2\n$$",
+          "title": "84 号规则模 3 的中心列是否从时刻 1 起循环取值 (1, 2, 2)？",
+          "value": "公式给出每个时刻的中心格取值。中心值在模 3 下始终为单位，且局部规则保持左半轴为零，因此可用原文推论 1 和 2 得到模 3 的任意正整数次幂时，对角族在每个有限窗口内均构成基。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Tigran Nersissian"
+        ],
+        "locator": "arXiv:2609.25078v1, Remark 6, “The outstanding Rule 84 case,” p. 12, and §19, first paragraph, p. 42.",
+        "path": "README.md",
+        "prior_credit": "Nersissian records the finite prefix for 0 ≤ t < 2048 in Remark 6. The TrureTuring project proves the full center-column formula using a time-indexed window invariant in the cited Lean declaration.",
+        "revision": "528e9305545da8b6850f024188f0aeaac398b629",
+        "sha256": "f1b6f16a40c610fef7db87cda2cb366d83d833f54b1168edfa2fb606ebe1e467"
+      },
+      "state": "preparing",
+      "target_digest": "1430e1f75a9749b5fef7de4f9c205b066ee0177ff45387a0163092366eb3668a"
+    }
+  }
 }
