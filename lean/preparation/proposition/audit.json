@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Time includes zero and the spatial domain includes negative sites, zero, and positive sites.",
+      "clause": "domain",
+      "conclusion": "The declaration gives a cell value in the same residue ring for each pair of arguments.",
+      "definitions": "The codomain ZMod 3 is the residue ring Z/3Z. Negative site indices have integer type.",
+      "dependencies": "The local rule and the orbit use the same codomain, so all neighborhood arithmetic takes place modulo three.",
+      "hypotheses": "The modulus is fixed at three in Remark 6 and is built into the orbit codomain.",
+      "nonvacuity": "Both input domains are inhabited, and the recursive equations specify an output for each input.",
+      "quantifiers": "The orbit is defined for every natural-number time and every integer lattice site.",
+      "scope_and_credit": "The types specialize Nersissian’s Definition 1 and Remark 6 to the stated integer-lattice orbit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The origin takes the first branch and negative and positive integers other than zero take the second branch.",
+      "clause": "single-seed",
+      "conclusion": "The starting row has value one at x = 0 and zero at every other site, as the frozen assumption states.",
+      "definitions": "The equality test x = 0 implements the single seed of value one at the origin on a zero background.",
+      "dependencies": "The zero-time equation of the frozen orbit supplies the initial configuration for the successor equation.",
+      "hypotheses": "The initial configuration is fixed by the equation for time zero and matches the paper’s single-seed setting.",
+      "nonvacuity": "The explicit initial row constructs the required configuration and assigns the value at every lattice site.",
+      "quantifiers": "The time-zero row is specified for every integer x by the orbit’s zero-time equation.",
+      "scope_and_credit": "The seed convention comes from the single-seed orbit in Nersissian’s Definition 1 and Theorem 4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At x = 0 the left input is at −1. All three neighbor coordinates exist for every integer x.",
+      "clause": "local-update",
+      "conclusion": "The successor cell is exactly the polynomial value in ZMod 3, with the product and sum grouped as in the source.",
+      "definitions": "The Rule 84 lift in Remark 6 is (a+b+ab)(1+c). The arguments follow Definition 1 in left, center, right order.",
+      "dependencies": "The recurrence uses the three indicated cells of the preceding row and the fixed polynomial in ZMod 3.",
+      "hypotheses": "The three coordinates x−1, x, and x+1 are taken in the same previous row of the fixed orbit.",
+      "nonvacuity": "The fixed time-zero row and the total polynomial recursively determine each successor row.",
+      "quantifiers": "The successor equation applies at every natural time t and integer site x and uses only values at time t.",
+      "scope_and_credit": "The polynomial is from Nersissian’s Remark 6 and the integer-lattice neighbor order is from Definition 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first repeating block starts at time one, immediately after this separately specified initial entry.",
+      "clause": "time-zero",
+      "conclusion": "The first conjunct states exactly A(0,0) = 1, which is the first entry listed in Remark 6.",
+      "definitions": "The expression A(0,0) is the value of the specified orbit at the origin of time and space.",
+      "dependencies": "The equality at time zero refers to the zero-time branch of the frozen orbit and its fixed seed.",
+      "hypotheses": "The seed fixes the orbit’s time-zero value at x = 0 to the residue one.",
+      "nonvacuity": "The origin of the explicit time-zero row realizes the asserted first entry of the center column.",
+      "quantifiers": "The time-zero equality is a top-level conjunct at the fixed site x = 0.",
+      "scope_and_credit": "Nersissian’s Remark 6 lists the initial entry, which the frozen target includes as a separate conjunct.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At s = 0 this phase is time 1. As s increases, each next occurrence is three time steps later.",
+      "clause": "phase-1",
+      "conclusion": "This conjunct gives the value 1 at time 3s+1, the entry in position 1 of the block (1,2,2).",
+      "definitions": "The index 3s+1 is a time in ℕ, the site is zero in ℤ, and the cell value is a residue in ZMod 3.",
+      "dependencies": "The conjunct uses rule84ModThreeOrbit at site zero and shares the universal binder with the other phases.",
+      "hypotheses": "The equality uses the fixed single-seed orbit over ZMod 3 and its stated synchronous local update.",
+      "nonvacuity": "The natural numbers index infinitely many blocks, and the given recursion defines the center cell at each one.",
+      "quantifiers": "The shared binder ranges over every natural s and includes exact time 3s+1 in each block.",
+      "scope_and_credit": "Nersissian lists position 1 of the observed block in Remark 6. Section 19 asks for an all-time proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At s = 0 this phase is time 2. As s increases, each next occurrence is three time steps later.",
+      "clause": "phase-2",
+      "conclusion": "This conjunct gives the value 2 at time 3s+2, the entry in position 2 of the block (1,2,2).",
+      "definitions": "The index 3s+2 is a time in ℕ, the site is zero in ℤ, and the cell value is a residue in ZMod 3.",
+      "dependencies": "The conjunct uses rule84ModThreeOrbit at site zero and shares the universal binder with the other phases.",
+      "hypotheses": "The equality uses the fixed single-seed orbit over ZMod 3 and its stated synchronous local update.",
+      "nonvacuity": "The natural numbers index infinitely many blocks, and the given recursion defines the center cell at each one.",
+      "quantifiers": "The shared binder ranges over every natural s and includes exact time 3s+2 in each block.",
+      "scope_and_credit": "Nersissian lists position 2 of the observed block in Remark 6. Section 19 asks for an all-time proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At s = 0 this phase is time 3. As s increases, each next occurrence is three time steps later.",
+      "clause": "phase-3",
+      "conclusion": "This conjunct gives the value 2 at time 3s+3, the entry in position 3 of the block (1,2,2).",
+      "definitions": "The index 3s+3 is a time in ℕ, the site is zero in ℤ, and the cell value is a residue in ZMod 3.",
+      "dependencies": "The conjunct uses rule84ModThreeOrbit at site zero and shares the universal binder with the other phases.",
+      "hypotheses": "The equality uses the fixed single-seed orbit over ZMod 3 and its stated synchronous local update.",
+      "nonvacuity": "The natural numbers index infinitely many blocks, and the given recursion defines the center cell at each one.",
+      "quantifiers": "The shared binder ranges over every natural s and includes exact time 3s+3 in each block.",
+      "scope_and_credit": "Nersissian lists position 3 of the observed block in Remark 6. Section 19 asks for an all-time proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c129217d858a15637e9b7c84b0f513a18c0b64d44f514d15209925fb938d81b7",
+  "repository": "lean4human/L4H-20261210-080813-15DC-nersissian-2026-rule84-mod-three-center-column",
+  "reviewer_operation": "site-review-7WwBKz7j6VW7mhVVO2_mjtZRLAKl-HpbZLCrZnSzlX4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared Definition 1 and the single-seed context of Theorem 4 with Remark 6 and the first paragraph of Section 19 in arXiv:2609.25078v1. The frozen manuscript and Lean code retain the integer lattice, the modulus, the fixed single seed, the synchronous rule with ordered neighbors, and the initial center entry. Every positive time is uniquely 3s+j with s natural and j equal to 1, 2, or 3, so the three equality clauses express the whole repeating block for all time. The finite range in Remark 6 describes the observation. The all-time scope follows from the author’s explicit request in Section 19.",
+  "source_digest": "f1b6f16a40c610fef7db87cda2cb366d83d833f54b1168edfa2fb606ebe1e467",
+  "target_id": "proposition"
+}
