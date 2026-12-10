@@ -24,6 +24,30 @@
           "value": "公式给出每个时刻的中心格取值。中心值在模 3 下始终为单位，且局部规则保持左半轴为零，因此可用原文推论 1 和 2 得到模 3 的任意正整数次幂时，对角族在每个有限窗口内均构成基。"
         }
       },
+      "review": {
+        "boundary_cases": "Time zero is explicit. At s = 0 the three phases are times 1, 2, and 3, and consecutive blocks cover all positive times. The integer lattice admits negative neighbors.",
+        "correspondence": {
+          "conclusion": "The center value is one at time zero. For every natural s the center values at 3s+1, 3s+2, and 3s+3 are one, two, and two, respectively.",
+          "correspondence": "The frozen orbit implements the same seed and polynomial in ZMod 3. The frozen proposition conjoins the initial equality and the three phase equalities under the shared natural-number binder.",
+          "definitions": "Definition 1 on page 4 specifies the canonical positive-coefficient lift, the order of its three inputs, and the integer-lattice orbit. Remark 6 supplies the Rule 84 polynomial.",
+          "hypotheses": "Time is natural, sites are integers, the modulus is three, and the initial row is one at the origin and zero elsewhere. Every site uses the same synchronous update.",
+          "reviewer": "site-review-7WwBKz7j6VW7mhVVO2_mjtZRLAKl-HpbZLCrZnSzlX4",
+          "scope": "The target captures the exact all-time modulo-three pattern for this seed. Diagonal-basis universality at powers of three follows using source results and has separate mathematical scope.",
+          "source_statement": "Remark 6 on page 12 gives the initial one and the observed positive-time block (1,2,2). Section 19 on page 42 calls for an all-time invariant or recurrence proof."
+        },
+        "dependencies": "The frozen definitions use Mathlib for ZMod 3. Paper Definition 1 and Remark 6 fix the mathematical data, and the paper’s finite test provides the observation prompting the question.",
+        "domains": "The domain of the orbit is ℕ × ℤ and its codomain is the ring ZMod 3. The phase index s varies over all natural numbers.",
+        "evidence": {
+          "audit_sha256": "f49a0a260e33831c455ee593fef09bf8394e16813807a09ac76a60fd827a4460",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c129217d858a15637e9b7c84b0f513a18c0b64d44f514d15209925fb938d81b7"
+        },
+        "nonvacuity": "The zero-time row and successor recurrence specify a concrete total orbit, and every natural s determines three positive-time indices.",
+        "preparer": "site-publication-528e9305545da8b6850f024188f0aeaac398b629",
+        "reviewer": "site-review-7WwBKz7j6VW7mhVVO2_mjtZRLAKl-HpbZLCrZnSzlX4",
+        "source_sha256": "f1b6f16a40c610fef7db87cda2cb366d83d833f54b1168edfa2fb606ebe1e467",
+        "target_digest": "1430e1f75a9749b5fef7de4f9c205b066ee0177ff45387a0163092366eb3668a"
+      },
       "source": {
         "authors": [
           "Tigran Nersissian"
@@ -34,7 +58,7 @@
         "revision": "528e9305545da8b6850f024188f0aeaac398b629",
         "sha256": "f1b6f16a40c610fef7db87cda2cb366d83d833f54b1168edfa2fb606ebe1e467"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1430e1f75a9749b5fef7de4f9c205b066ee0177ff45387a0163092366eb3668a"
     }
   }
